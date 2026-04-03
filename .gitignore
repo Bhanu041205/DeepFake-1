@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.venv*/
+
+# Data (keep large datasets out of git)
+data/raw/
+data/prepared/
+data/processed/
+
+# Uploads / generated artifacts
+uploads/
+logs/
+evaluation_logs/
+selected_checkpoints/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Kaggle credentials (if you store it in-repo)
+.kaggle/
+
+# Backend
+backend/uploads/
+backend/logs/
+backend/.env
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env.*.local

@@ -1,0 +1,149 @@
+# -------------------------
+# 🐍 Python build artifacts
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+*.pyo
+*.pyd
+*.pdb
+.installed.cfg
+.eggs/
+build/
+dist/
+develop-eggs/
+downloads/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+
+# -------------------------
+# 🧠 Virtual environments
+# -------------------------
+env/
+venv/
+.venv/
+.venv-1/
+ENV/
+
+# -------------------------
+# 🧰 IDE / Editor files
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.code-workspace
+
+# -------------------------
+# 💻 Operating system files
+# -------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------
+# 🧾 Git
+# -------------------------
+.git/
+.gitignore
+
+# -------------------------
+# 📄 Documentation (keep essential ones)
+# -------------------------
+*.md
+DOCUMENTATION_INDEX.md
+QUICK_START.md
+README.md
+*.txt
+!requirements.txt
+!runtime.txt
+
+# -------------------------
+# 🧪 Development & test scripts
+# -------------------------
+test_*.py
+*_test.py
+validate_*.py
+print_metrics.py
+hyperparameter_sweep.py
+download_datasets.py
+tune_with_outside_videos.py
+train_*.py
+!train_pretrained.py
+
+# -------------------------
+# 💾 Data, Checkpoints, and Large Files
+# -------------------------
+data/
+datasets/
+uploads/
+uploads.json
+-p/
+*.csv
+*.mp4
+*.avi
+*.mkv
+*.zip
+*.tar
+*.gz
+*.h5
+*.onnx
+*.pt
+*.pth
+
+# Exclude unnecessary model or training artifacts
+checkpoint_epoch_*.pt
+rnn_dummy_checkpoint.pt
+selected_checkpoints/
+resumed_training/
+checkpoints/
+models/
+
+# -------------------------
+# 🧩 Logs & cache
+# -------------------------
+logs/
+evaluation_logs/
+*.log
+__cache__/
+tmp/
+temp/
+
+# -------------------------
+# ⚙️ Config & Secrets
+# -------------------------
+.env
+users.json
+hpo_results.csv
+evaluation_summary.csv
+training_metrics_improved.csv
+preds_epoch_6.csv
+
+# -------------------------
+# ⚡ Batch/Shell scripts
+# -------------------------
+*.bat
+*.ps1
+*.sh
+
+# -------------------------
+# 🧱 App variants / experiments
+# -------------------------
+app_new.py
+
+# -------------------------
+# ⚙️ CI/CD & Deployment helpers
+# -------------------------
+Dockerfile
+railway.json
+render.yaml
+docker-compose.yml
